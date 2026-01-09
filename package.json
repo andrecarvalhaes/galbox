@@ -1,0 +1,35 @@
+{
+  "name": "galbox-ecommerce",
+  "version": "1.0.0",
+  "description": "E-commerce de boxes surpresa de camisas de futebol",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@next-auth/prisma-adapter": "^1.0.7",
+    "next-auth": "^4.24.5",
+    "prisma": "^5.6.0",
+    "@prisma/client": "^5.6.0",
+    "stripe": "^14.0.0",
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.0",
+    "twilio": "^4.19.0",
+    "react-icons": "^4.12.0",
+    "tailwindcss": "^3.3.6",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  },
+  "devDependencies": {
+    "eslint": "^8.54.0",
+    "eslint-config-next": "^14.0.0"
+  }
+}
